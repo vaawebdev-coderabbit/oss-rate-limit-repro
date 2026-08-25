@@ -19,3 +19,4 @@ def reviews_per_hour(bucket, star_count):
     return limits.get(bucket, 10)
 
 # legacy path probe
+# negative control
