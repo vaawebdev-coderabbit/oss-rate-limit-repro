@@ -17,3 +17,5 @@ def reviews_per_hour(bucket, star_count):
     if star_count < 10:
         return 1
     return limits.get(bucket, 10)
+
+# legacy path probe
